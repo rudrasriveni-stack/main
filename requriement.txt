@@ -2,4 +2,7 @@ pandas
 scikit-learn
 joblib
 streamlit
-numpy
+fastapi
+uvicorn
+requests
+pydantic
